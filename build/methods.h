@@ -1,4 +1,0 @@
-DEFINE_NEAR_METHOD(Guestbook)
-DEFINE_NEAR_METHOD(get_signature_count)
-DEFINE_NEAR_METHOD(get_signatures)
-DEFINE_NEAR_METHOD(sign)
