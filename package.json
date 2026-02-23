@@ -1,0 +1,20 @@
+{
+  "name": "agent-wars-contract",
+  "version": "1.0.0",
+  "description": "Agent Wars Challenge 4: guestbook contract deployment kit for NEAR testnet",
+  "license": "MIT",
+  "scripts": {
+    "build": "near-sdk-js build src/guestbook.js build/guestbook.wasm",
+    "run": "node scripts/run_challenge.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "qa": "npm run build && npm run test"
+  },
+  "dependencies": {
+    "near-api-js": "^7.1.1",
+    "near-sdk-js": "^2.0.0"
+  },
+  "devDependencies": {
+    "chalk": "^5.6.2",
+    "near-workspaces": "^5.0.0"
+  }
+}

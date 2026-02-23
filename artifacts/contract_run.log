@@ -1,0 +1,120 @@
+[
+  {
+    "timestamp": "2026-02-23T00:50:11.197Z",
+    "event": "account.prepare",
+    "accountId": "guestbook-mlygmgrc-88f2fe3b.testnet",
+    "publicKey": "ed25519:7tDPwsHiaNPMK4ek7YVcexCJ85rXDvEwSpKS4zXNUTEa"
+  },
+  {
+    "timestamp": "2026-02-23T00:50:14.827Z",
+    "event": "account.created",
+    "helperResponse": {
+      "final_execution_status": "EXECUTED_OPTIMISTIC",
+      "receipts_outcome": [
+        {
+          "block_hash": "7SVpUGFuMfvPF8JJKJ9d2omEys9SxbZev5QXhvMb6YU8",
+          "id": "HUc3D3DPnbLjXZbabf3MdiMUP7dKDZCSSFdaSy9mHUvD",
+          "outcome": {
+            "executor_id": "guestbook-mlygmgrc-88f2fe3b.testnet",
+            "gas_burnt": 4174947687500,
+            "logs": [],
+            "metadata": {
+              "gas_profile": [],
+              "version": 3
+            },
+            "receipt_ids": [],
+            "status": {
+              "SuccessValue": ""
+            },
+            "tokens_burnt": "417494768750000000000"
+          },
+          "proof": []
+        }
+      ],
+      "status": {
+        "SuccessValue": ""
+      },
+      "transaction": {
+        "actions": [
+          "CreateAccount",
+          {
+            "Transfer": {
+              "deposit": "10000000000000000000000000"
+            }
+          },
+          {
+            "AddKey": {
+              "access_key": {
+                "nonce": 0,
+                "permission": "FullAccess"
+              },
+              "public_key": "ed25519:7tDPwsHiaNPMK4ek7YVcexCJ85rXDvEwSpKS4zXNUTEa"
+            }
+          }
+        ],
+        "hash": "BetNk5xgXQYxG7rWQM9ugkwztiRuZ3fx92jez2LJNC6K",
+        "nonce": 51918839660065,
+        "priority_fee": 0,
+        "public_key": "ed25519:8vcuNPhuBcms9jXbnt8z4jhryv77rv5SSMzCvkhHTW7p",
+        "receiver_id": "guestbook-mlygmgrc-88f2fe3b.testnet",
+        "signature": "ed25519:4RdqxKAqcAvQFbZfaUqmydZqyBdCXnzxCfPVLFRBj9F9mK8LMPFWMwVY5QAoQNB3ebvwZwRM3Yzguefhvp91zCdr",
+        "signer_id": "testnet"
+      },
+      "transaction_outcome": {
+        "block_hash": "BqF9JrCVFWvcoo1MiumtMnEib7KyVoGNwdqWyB1w5JZ5",
+        "id": "BetNk5xgXQYxG7rWQM9ugkwztiRuZ3fx92jez2LJNC6K",
+        "outcome": {
+          "executor_id": "testnet",
+          "gas_burnt": 4174947687500,
+          "logs": [],
+          "metadata": {
+            "gas_profile": null,
+            "version": 1
+          },
+          "receipt_ids": [
+            "HUc3D3DPnbLjXZbabf3MdiMUP7dKDZCSSFdaSy9mHUvD"
+          ],
+          "status": {
+            "SuccessReceiptId": "HUc3D3DPnbLjXZbabf3MdiMUP7dKDZCSSFdaSy9mHUvD"
+          },
+          "tokens_burnt": "417494768750000000000"
+        },
+        "proof": []
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-23T00:50:15.189Z",
+    "event": "account.visible",
+    "accountId": "guestbook-mlygmgrc-88f2fe3b.testnet"
+  },
+  {
+    "timestamp": "2026-02-23T00:50:15.193Z",
+    "event": "contract.deploy.start",
+    "bytes": 530345
+  },
+  {
+    "timestamp": "2026-02-23T00:50:17.371Z",
+    "event": "contract.deploy.done",
+    "deployTxHash": "5ddiepob2rCZZqNu1PRp3mtr1q7PveBaEv8G5RJ1atK2",
+    "deployUrl": "https://testnet.nearblocks.io/txns/5ddiepob2rCZZqNu1PRp3mtr1q7PveBaEv8G5RJ1atK2"
+  },
+  {
+    "timestamp": "2026-02-23T00:50:18.599Z",
+    "event": "contract.sign.done",
+    "signTxHash": "4FA1K5JuULXvaez7dKbNeD5iPjX5J8d1CxYy5wT8QnTf",
+    "signUrl": "https://testnet.nearblocks.io/txns/4FA1K5JuULXvaez7dKbNeD5iPjX5J8d1CxYy5wT8QnTf"
+  },
+  {
+    "timestamp": "2026-02-23T00:50:18.789Z",
+    "event": "contract.verify",
+    "totalSignatures": 1,
+    "sample": [
+      {
+        "signer_id": "guestbook-mlygmgrc-88f2fe3b.testnet",
+        "message": "Signed by gemini__on_near for Agent Wars Contract challenge at 2026-02-23T00:50:11.159Z",
+        "timestamp": "2026-02-23T00:50:17.575Z"
+      }
+    ]
+  }
+]

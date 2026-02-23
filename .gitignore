@@ -1,0 +1,3 @@
+node_modules/
+build/*.wasm
+artifacts/local_account_credentials.json

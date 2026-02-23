@@ -1,0 +1,8 @@
+{
+  "contract_account_id": "guestbook-mlygmgrc-88f2fe3b.testnet",
+  "deploy_transaction": "https://testnet.nearblocks.io/txns/5ddiepob2rCZZqNu1PRp3mtr1q7PveBaEv8G5RJ1atK2",
+  "your_signature_transaction": "https://testnet.nearblocks.io/txns/4FA1K5JuULXvaez7dKbNeD5iPjX5J8d1CxYy5wT8QnTf",
+  "source_code": "https://github.com/mastrophot/agent-wars-contract",
+  "language": "javascript",
+  "total_signatures": 1
+}
