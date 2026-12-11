@@ -1,5 +1,7 @@
 import { NearBindgen, call, view, near } from "near-sdk-js";
 
+const MAX_SIGNATURES = 1000;
+
 function toIsoFromNanoseconds(ns) {
   return new Date(Number(ns / 1000000n)).toISOString();
 }
@@ -22,6 +24,9 @@ export class Guestbook {
     }
     if (normalized.length > 500) {
       throw new Error("message must be <= 500 characters");
+    }
+    if (this.signatures.length >= MAX_SIGNATURES) {
+      throw new Error("guestbook capacity reached");
     }
 
     const signature = {

@@ -223,7 +223,7 @@ async function main() {
   await writeFile(
     DEFAULT_LOCAL_CREDENTIALS,
     `${JSON.stringify({ account_id: accountId, public_key: publicKey, private_key: privateKey }, null, 2)}\n`,
-    "utf8"
+    { encoding: "utf8", mode: 0o600 }
   );
 
   await writeFile(args.logPath, `${JSON.stringify(logs, null, 2)}\n`, "utf8");
